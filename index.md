@@ -4,4 +4,4 @@ layout: home
 
 # Forward Motion
 
-Welcome to our improv group.
+Connect with people, Learn life skills, and Laugh along the way
