@@ -88,7 +88,7 @@ h1, h2, h3, p {
 
 .site-nav a:hover,
 .site-nav a[aria-current="page"] {
-  color: #1a1a1a;
+  color: #f06400;
   border-bottom-color: #c6f700ff;
 }
 
