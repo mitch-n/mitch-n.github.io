@@ -88,8 +88,8 @@ h1, h2, h3, p {
 
 .site-nav a:hover,
 .site-nav a[aria-current="page"] {
-  color: #f06400;
-  border-bottom-color: #c6f700ff;
+  color: black;
+  border-bottom-color: darkorange;
 }
 
 /* Hero */
@@ -106,7 +106,7 @@ h1, h2, h3, p {
 }
 
 .highlight {
-  background-color: #c6f700ff;
+  background-color: chartreuse;
   padding: 0 0.15em;
 }
 
@@ -129,7 +129,7 @@ h1, h2, h3, p {
 .button {
   display: inline-block;
   padding: 0.8rem 1.3rem;
-  background-color: #c6f700ff;
+  background-color: chartreuse;
   color: #1a1a1a;
   text-decoration: none;
   border: 2px solid #1a1a1a;
@@ -142,7 +142,7 @@ h1, h2, h3, p {
 }
 
 .text-link {
-  color: #f06400;
+  color: darkorange;
   font-weight: 600;
   text-underline-offset: 0.2em;
 }
@@ -157,7 +157,7 @@ h1, h2, h3, p {
 
 .card {
   padding-top: 1rem;
-  border-top: 4px solid #f06400;
+  border-top: 4px solid darkorange;
 }
 
 .card h3 {
