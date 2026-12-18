@@ -1,0 +1,71 @@
+# Improv fundamentals content for fundamentals.html and games.html
+# Run build_fundamentals.py after editing this file to update both pages.
+#
+# skills: ordered list, in the order they should be taught.
+#   name:        the skill name
+#   level:       beginner or advanced
+#   description: what the skill is and why it matters
+#   dos:         things to do
+#   donts:       things to avoid
+#
+# games: each game is written once. A game can practice several skills.
+#   name:        the game name
+#   group_size:  for example "2" or "3+"
+#   description: how to play it
+#   skills:      list of skill names (must match a name above) this game practices
+
+skills:
+  - name: Leave your ego at the door
+    level: beginner
+    description: Improv relies on trust, connection and confidence. You are not better nor worse than anyone else, we all have strengths and weaknesses.
+    dos:
+      - Treat others as peers and friends
+      - Start with confidence, even if you don't feel it yet
+      - Be encouraging, and laugh at others' jokes
+    donts:
+      - See yourself as an imposter who doesn't belong
+      - Look down on others, regardless of age or skill
+
+  - name: Don't be funny
+    level: beginner
+    description: Improv games are funny when players follow the rules and commit to each situation as if it's real.
+    dos:
+      - Play the games as straight as possible
+      - Commit to every situation
+      - Make others look brilliant
+    donts:
+      - Break the rules for a cheap joke
+
+  - name: Listen
+    level: beginner
+    description: Be fully engaged in every game. Know whats going on and become part of the world that is being created. Everything that happens should affect you in some way.
+    dos:
+      - Pay attention to the full scene
+      - Participate, even when you are not the one talking
+    donts:
+      - Think what you are going to say
+
+  - name: Yes, and
+    level: beginner
+    description: This is one of the most basic rules of improv. Whatever has happened, you must agree and move it forward by adding something new. When someone says "Doctor we need you", you are now a Doctor, and you need 5 cc's of adrenaline, STAT!
+    dos:
+      - Make active choices
+      - Let things change and develop
+      - Make someone else's choice matter
+    donts:
+      - Ask questions
+      - Negate
+
+games:
+  - name: That's AWESOME!
+    group_size: "2+"
+    description: Players form a circle and take turns sharing something positive that happened to them recently. The whole group responds in unison with an emphatic "That's AWESOME!"
+    skills:
+      - Leave your ego at the door
+
+  - name: Don't make me laugh
+    group_size: "3+"
+    description: One player performs a scene living the most mundane, uneventful day possible. If anyone laughs another player takes their place and continues the same scene.
+    skills:
+      - Don't be funny
+
